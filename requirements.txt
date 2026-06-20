@@ -1,0 +1,6 @@
+langchain
+langchain_ollama
+langchain-mcp-adapters
+pyhton-dotenv
+streamlit
+langchain_core
